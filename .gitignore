@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# PackingTS-main: do not commit artifacts/secrets/data by default
+PackingTS-main/credentials
+PackingTS-main/build/
+PackingTS-main/build
+PackingTS-main/logs/
+PackingTS-main/outputs/
+PackingTS-main/notebooks/results/
+PackingTS-main/notebooks/plots/
+PackingTS-main/models/
+
+# Datasets / annotations (often large / sensitive)
+PackingTS-main/data/
+PackingTS-main/series/
+PackingTS-main/data.json
+PackingTS-main/idx/
+
